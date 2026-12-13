@@ -9,7 +9,15 @@ Tutte le novità e le revisioni dei testi in gioco, dalla più recente alla prim
 
 ## Revisioni rilasciate
 
-### `U50.4 — Revisione r1` *(10 dicembre 2026 — versione attuale, richiede Patcher v1.7.0+)*
+### `U50.4 — Revisione r2` *(13 dicembre 2026 — versione attuale, richiede Patcher v1.7.0+)*
+- **Integrazione massiccia Freemont (`46.949` contributi integrati e validati su `718.141` / `824.166` righe totali)**:
+  - **`19.054` conferme esatte** e **`27.110` revisioni promosse** nelle regioni più recenti e storiche (tra cui **Gundabad**, **L'eredità di Durin Libri 1–11**, **Oltrecontea**, **l'Angolo** e **Bosco Selvaggio**), riparate anche `10` etichette d'interfaccia brevi per la massima chiarezza nei menu di gioco (*Ripara Tutto*, *Vendi Tutto*, *Crea Tutto*, *Mostra Tracciatore*, ecc.).
+  - **`785` nuovi accordi dinamici Maschile/Femminile e tag di genere sugli oggetti** (`2.052` contesti dinamici totali) per accordare correttamente titoli, notifiche e oggetti in base al personaggio.
+- **Allineamento globale al Glossario `V3.4` (`856` voci verificate sul canone Alliata/Principe)**:
+  - Uniformate quasi **`10.000` righe di gioco (`9.922`)** sul canone storico Alliata/Principe (*Tuc*, *Confiniere*, *Guardacontea*, *Sveltolampo*, *Rombirivo*, *Surcolle*, *Estemnet*/*Ovestemnet*, *Lungobarbi*, *Fedifraghi*, *Monti Bianchi*, *Caverna-municipio*, *Cancello dell'Agrifogliere*).
+  - Corrette in tutta la Terra di Mezzo le occorrenze di *Durin il Senzamorte* (al posto di «l'Immortale»), *Lotho Pustola*, *il Plasmatore* e *Halmur Plasmapietra*.
+
+### `U50.4 — Revisione r1` *(10 dicembre 2026 — richiede Patcher v1.7.0+)*
 - **Allineamento completo alla nuova patch ufficiale LOTRO `U50.4` (`717.943` / `824.166` righe al `100%`, `0` chiavi in sospeso)**:
   - **Festival di Yule 2026 a Dimora d'Inverno & Istanze**: tradotti manualmente tutti i `392` nuovi testi di gioco tra cui la nuova catena narrativa di missione (*La Festa di Yule degli Hobbit di Buon Gusto* con gli inviti nella Contea, *Ecco il Tuo Invito*, *Alla Ricerca delle Migliori Pietanze*, *In Atmosfera di Festa*, *Addobbare la Sala*, *Alimentare il Fuoco*, *Gli Ingredienti di un Disastro*, *Sulla Bocca di Tutti* e il nuovo titolo giocatore *Organizzatore/Organizzatrice di Feste*) e le descrizioni delle istanze *Ancothrond, il Forte delle Zanne* e *Ost Morthil, la Spina Nera*.
   - **Ricompense Yule 2026 & Lande di Etten**: tradotti i set cosmetici *Prugna Candita*, gli arredi *Prugna d'Inverno*, i nuovi compagni animali e cavalcature (*Corgi di Biblioteca*, *Cane da Tasso Pomellato*, *Volpe Invernale*, *Renna Prugna Candita*, *Renna in Miniatura*/*Danzatore*), i nuovi scrigni *Yule Passati 2019-2024* e i pacchetti *Dono Invernale*, oltre ai nuovi avvisi delle reliquie *Volto di Sauron*, *Volto di Gil-galad*, *Dono della Carroccia* e *Frammento della Corona di Mordirith* nelle Lande di Etten e negli Scavi di Frór.

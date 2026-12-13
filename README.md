@@ -6,7 +6,7 @@ La traduzione copre **missioni, dialoghi, interfaccia, abilità e oggetti**, olt
 
 > 🌐 **Sito ufficiale LotRO Italia**: **[lotroitalia.it](https://lotroitalia.it/)** — [Guida all'installazione](https://lotroitalia.it/guida-installazione/) · [Canone & Moduli](https://lotroitalia.it/canone-e-moduli/) · [Glossario EN ↔ IT](https://lotroitalia.it/glossario-lotro/) · [Comandi Chat `/`](https://lotroitalia.it/comandi-chat/) · [La Storia](https://lotroitalia.it/la-storia/) · [Trasparenza & Privacy](https://lotroitalia.it/trasparenza-e-privacy/)
 >
-> 💛 **Un ringraziamento speciale a Freemont!** Ha condiviso con il progetto oltre **380.000 traduzioni**: gran parte del testo italiano che leggi in gioco è merito anche suo.
+> 💛 **Un ringraziamento speciale a Freemont!** Ha condiviso con il progetto oltre **418.000 traduzioni**: gran parte del testo italiano che leggi in gioco è merito anche suo.
 
 ---
 

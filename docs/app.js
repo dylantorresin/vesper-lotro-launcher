@@ -38,7 +38,7 @@
     var summaryEl = document.getElementById("mockup-summary");
     var updateMockupSummary = function () {
       if (!summaryEl) return;
-      var totalMb = 36.23;
+      var totalMb = 36.31;
       var count = 1;
       for (var j = 0; j < modInputs.length; j += 1) {
         var cb = modInputs[j];
@@ -480,7 +480,7 @@
           var tag = typeof rel.tag_name === "string" ? rel.tag_name.trim() : "";
           var badge = document.getElementById("live-version-badge");
           if (tag && badge && /^v\d+\.\d+\.\d+$/.test(tag)) {
-            badge.textContent = "Patcher " + tag + " · Testi U50.4 r1 · Windows x64";
+            badge.textContent = "Patcher " + tag + " · Testi U50.4 r2 · Windows x64";
           }
         })
         .catch(function () {});
