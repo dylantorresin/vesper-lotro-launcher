@@ -1,15 +1,29 @@
-# Changelog — Vesper LotRO Patcher (`Windows x64`)
+# Changelog Pubblico — Vesper Launcher (`Windows x64`)
 
-Storico delle versioni dell'applicazione desktop **Vesper LotRO Patcher**, dalla più recente alla prima.
+Storico pubblico delle versioni dell'applicazione desktop **Vesper Launcher** su GitHub Releases e Microsoft Store, dalla più recente alla prima.
 
-> Scarica l'ultima versione da **[GitHub Releases](https://github.com/dylantorresin/vesper-lotro-patcher/releases/latest)**.  
+> Fonte canonica delle note pubbliche del launcher (sincronizzata come `CHANGELOG-PATCHER.md` su **[dylantorresin/vesper-lotro-launcher](https://github.com/dylantorresin/vesper-lotro-launcher/releases/latest)**).  
 > Per le revisioni dei testi in gioco vedi **[Changelog Traduzione (`CHANGELOG-TRADUZIONE.md`)](CHANGELOG-TRADUZIONE.md)**.
 
 ---
 
 ## Versioni rilasciate
 
-### `v1.7.2` *(8 dicembre 2026 — versione attuale)*
+### `v2.0.2` *(15 dicembre 2026 — versione attuale su Microsoft Store; distribuzione esclusiva MSIX)*
+- **Distribuzione esclusiva tramite Microsoft Store (`Vesper Launcher`)**: da `v2.0.2` l'applicazione desktop viene distribuita **unicamente** come pacchetto ufficiale Microsoft Store MSIX ([Microsoft Store](https://apps.microsoft.com/detail/9PFPC326XMBF)) — niente più installer `.exe` da scaricare manualmente e zero avvisi Windows SmartScreen. Chi utilizza una vecchia installazione `.exe` (`v1.x`) può passare in qualsiasi momento a **Vesper Launcher** su Store mantenendo intatti backup e impostazioni locali.
+- **Compatibilità piena *Star Wars: The Old Republic* (archivio append-only + backup originale)**: riscritto il motore di patching `.tor` in modalità append-only (l'archivio BioWare originale resta intatto bit-a-bit evitando qualsiasi codice `loc:` in gioco) con salvataggio automatico del backup binario originale per un ripristino inglese **esatto al 100%** in un clic. Chi aveva installato con `v2.0.0`/`v2.0.1` viene guidato automaticamente a una verifica una-tantum dei file su Steam/launcher EA prima di applicare la traduzione pulita.
+- **Interfaccia multi-gioco più pulita e coerente**: barra superiore semplificata nella schermata **Giochi**, badge colorato **`LOTRO` / `SWTOR`** sempre visibile nell'area giocatore e su **Vesper Translate Hub**, collegamenti *Discord Community* e *lotroitalia.it* dedicati all'area **LOTRO**, scheda **SWTOR** allineata a quella di **LOTRO** e selettore *Dimensione testo* spostato ordinatamente nelle **Impostazioni (`⚙`)**.
+
+### `v2.0.1` *(14 dicembre 2026)*
+- **Fix critico testi SWTOR (`loc:...` risolto)**: corretta la compressione Zstandard dell'archivio `.tor` in modo da includere sempre la dimensione esatta nel frame header richiesta dal client di *Star Wars: The Old Republic* (elimina i codici `loc:` in schermata selezione personaggio, menu e dialoghi).
+- **Riparazione automatica in 1 clic per chi aveva già installato con `v2.0.0`**: riaprendo **Vesper Launcher `v2.0.1`** e premendo **Aggiorna / Applica Traduzione** su SWTOR, l'archivio viene rilevato e riparato automaticamente senza dover passare da Steam.
+- **Interfaccia responsiva & accesso rapido in 1 clic**: nella schermata iniziale **Giochi** ora puoi cliccare direttamente su tutta la card di LOTRO o SWTOR per aprirlo subito (senza dover centrare il tasto `Apri`); corretto inoltre il layout a finestra intera e al ridimensionamento verticale rispettando la barra delle applicazioni di Windows.
+
+### `v2.0.0` *(14 dicembre 2026 — build di test su main)*
+- **Vesper Launcher Multi-Gioco (LOTRO + SWTOR)**: l'app desktop diventa ufficialmente **Vesper Launcher** con una nuova schermata iniziale per scegliere tra *The Lord of the Rings Online* (**LOTRO**) e *Star Wars: The Old Republic* (**SWTOR**, edizioni Steam ed EA/Broadsword, applicazione da pacchetto locale o OTA, Update Guard automatico, rollback inglese in 1 clic e Vesper Translate Hub SWTOR).
+- **Supporto volontario trasparente su Microsoft Store & Desktop**: reintrodotto il tasto **Supporta** con icona PayPal anche su Microsoft Store tramite schermata informativa dedicata (donazione 100% volontaria senza sblocchi digitali, chiarimento esplicito che Microsoft non è promotore né sponsor) e unificata l'icona desktop **Vesper Launcher** tra installer `.exe` e Microsoft Store.
+
+### `v1.7.2` *(8 dicembre 2026 — ultima build con installer `.exe` legacy)*
 - **Controllo permessi Windows & riavvio come Amministratore**: prima di installare, **Vesper** rileva se la cartella di LOTRO è protetta (es. `Program Files` con il launcher ufficiale), mostra indicazioni chiare al posto di `Accesso negato (os error 5)` e offre il pulsante **Riavvia come Amministratore** in 1 clic nella versione diretta `.exe` (su **Vesper Launcher** da Microsoft Store guida al tasto destro dal menu Start).
 - **Sblocco automatico `Sola lettura` e retry antivirus**: rimuove automaticamente l'eventuale flag *Sola lettura* su `client_local_English.dat` prima di applicare o ripristinare i testi ed effettua brevi tentativi automatici durante il salvataggio finale se Windows Defender o l'antivirus sta scansionando il file temporaneo.
 

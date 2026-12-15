@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Guida Installazione LOTRO in Italiano | LotRO Italia</title>
-  <meta name="description" content="Come installare la traduzione italiana di LOTRO in 4 passi su Steam o launcher ufficiale con Vesper Patcher, FAQ e ripristino inglese." />
+  <meta name="description" content="Come installare la traduzione italiana di LOTRO in 4 passi da Microsoft Store con Vesper Launcher su Steam o launcher ufficiale, FAQ e ripristino inglese." />
   <link rel="canonical" href="https://lotroitalia.it/guida-installazione/" />
   <link rel="icon" href="../assets/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="../assets/lotro-italia-logo.png" />
@@ -55,17 +55,17 @@
       {
         "@type": "HowTo",
         "name": "Come installare la traduzione italiana di The Lord of the Rings Online",
-        "description": "Installazione sicura in 4 passaggi con Vesper LotRO Patcher su Windows x64 (Steam e launcher ufficiale).",
+        "description": "Installazione sicura in 4 passaggi con Vesper Launcher da Microsoft Store (Windows x64, Steam e launcher ufficiale).",
         "step": [
           {
             "@type": "HowToStep",
-            "name": "Scarica Vesper Launcher o l'installer Windows x64",
-            "text": "Installa Vesper Launcher da Microsoft Store oppure scarica Vesper.LotRO.Patcher_1.7.2_x64-setup.exe dalla release ufficiale GitHub."
+            "name": "Installa Vesper Launcher da Microsoft Store",
+            "text": "Installa gratuitamente Vesper Launcher dalla pagina ufficiale Microsoft Store (pacchetto MSIX firmato, nessun installer .exe e zero avvisi SmartScreen)."
           },
           {
             "@type": "HowToStep",
-            "name": "Conferma avvio su Windows SmartScreen",
-            "text": "Se compare l'avviso blu Windows SmartScreen, clicca Ulteriori informazioni e poi Esegui comunque. Con il launcher ufficiale SSG (in Program Files), avvia Vesper come Amministratore."
+            "name": "Avvia Vesper Launcher e scegli LOTRO",
+            "text": "Apri Vesper Launcher dal menu Start e seleziona LOTRO (supporta anche SWTOR). Con il launcher ufficiale SSG in Program Files, avvia con tasto destro → Esegui come amministratore."
           },
           {
             "@type": "HowToStep",
@@ -87,7 +87,7 @@
             "name": "Funziona sia con il launcher ufficiale sia con Steam?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sì. Vesper LotRO Patcher rileva automaticamente la cartella di The Lord of the Rings Online (sia installazione standalone Standing Stone Games via Registro Windows sia Steam multi-disco tramite libraryfolders.vdf) e installa i file senza modificare irreversibilmente il client."
+              "text": "Sì. Vesper Launcher rileva automaticamente la cartella di The Lord of the Rings Online (sia installazione standalone Standing Stone Games via Registro Windows sia Steam multi-disco tramite libraryfolders.vdf) e installa i file senza modificare irreversibilmente il client."
             }
           },
           {
@@ -95,7 +95,7 @@
             "name": "Cosa succede quando esce una nuova patch ufficiale di LOTRO?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Tutti i testi invariati restano in italiano e solo le frasi aggiunte o modificate da Standing Stone Games restano temporaneamente in inglese finché non pubblichiamo l'aggiornamento. Dalla versione 1.7.0 Vesper rileva in meno di un secondo le sole sezioni toccate da SSG e le riallinea rapidamente: apri il Patcher e clicca Aggiorna Traduzione Italiana."
+              "text": "Tutti i testi invariati restano in italiano e solo le frasi aggiunte o modificate da Standing Stone Games restano temporaneamente in inglese finché non pubblichiamo l'aggiornamento. Vesper Launcher rileva in meno di un secondo le sole sezioni toccate da SSG e le riallinea rapidamente: apri Vesper Launcher e clicca Aggiorna Traduzione Italiana."
             }
           },
           {
@@ -108,10 +108,10 @@
           },
           {
             "@type": "Question",
-            "name": "Windows mostra l'avviso blu SmartScreen durante l'installazione: è normale?",
+            "name": "Serve ancora scaricare un file .exe o aggirare Windows SmartScreen?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sì, è normale per i nuovi eseguibili fan-made privi di certificato commerciale a pagamento. Clicca Ulteriori informazioni e poi Esegui comunque. Su ogni release trovi il file SHA256SUMS-installers.txt per verificare l'impronta crittografica esatta dell'installer."
+              "text": "No: dalla versione 2.0.2 Vesper Launcher è distribuito esclusivamente su Microsoft Store come app MSIX firmata, quindi non c'è alcun .exe da scaricare né avvisi blu di SmartScreen. Se arrivi da una vecchia installazione v1.x (.exe), i backup locali vengono comunque rilevati automaticamente."
             }
           },
           {
@@ -119,7 +119,7 @@
             "name": "Compare \"Accesso negato (os error 5)\" con il launcher ufficiale: come risolvo?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Chiudi Vesper e riaprilo con tasto destro → Esegui come amministratore (vale anche per Vesper Launcher dal menu Start). Se persiste, controlla che client_local_English.dat non sia in Sola lettura e che l'antivirus non blocchi la cartella di LOTRO."
+              "text": "Chiudi Vesper Launcher e riaprilo dal menu Start con tasto destro → Esegui come amministratore. Se persiste, controlla che client_local_English.dat non sia in Sola lettura e che l'antivirus non blocchi la cartella di LOTRO."
             }
           },
           {
@@ -127,7 +127,7 @@
             "name": "Cosa cambia con i generi Maschile/Femminile e gli articoli in U50.2 r10?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "La revisione U50.2 r10 introduce l'accordo grammaticale italiano automatico per genere del personaggio su titoli, imprese, reputazione, stati in combattimento e mestieri, oltre agli articoli dinamici su oggetti, notifiche di zaino/negozio e tooltip difensivi (Blocco, Parata, Schivata)."
+              "text": "La revisione U50.2 r10 (richiede Vesper v1.7.0+, oggi v2.0.2) introduce l'accordo grammaticale italiano automatico per genere del personaggio su titoli, imprese, reputazione, stati in combattimento e mestieri, oltre agli articoli dinamici su oggetti, notifiche di zaino/negozio e tooltip difensivi (Blocco, Parata, Schivata)."
             }
           },
           {
@@ -135,7 +135,7 @@
             "name": "I comandi chat / e gli emote restano in inglese?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sì. Tutti i comandi chat / e tutti i 276 comandi /emote restano al 100% in inglese così macro, plugin Lua e guide online funzionano sempre. Su lotroitalia.it/comandi-chat/ e dentro il Patcher trovi la guida ricercabile in italiano."
+              "text": "Sì. Tutti i comandi chat / e tutti i 276 comandi /emote restano al 100% in inglese così macro, plugin Lua e guide online funzionano sempre. Su lotroitalia.it/comandi-chat/ e dentro Vesper Launcher trovi la guida ricercabile in italiano."
             }
           },
           {
@@ -184,7 +184,7 @@
 
       <div class="header-actions">
         <a class="btn btn-discord btn-sm header-desktop-cta" href="https://discord.gg/KpAYHHsrzV" target="_blank" rel="noopener noreferrer">Discord</a>
-        <a id="header-download-btn" class="btn btn-primary btn-sm" href="https://github.com/dylantorresin/vesper-lotro-patcher/releases/download/v1.7.2/Vesper.LotRO.Patcher_1.7.2_x64-setup.exe">Scarica</a>
+        <a id="header-download-btn" class="btn btn-primary btn-sm" href="https://apps.microsoft.com/detail/9PFPC326XMBF" target="_blank" rel="noopener noreferrer">Scarica</a>
         <button id="mobile-menu-btn" class="icon-btn mobile-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Apri menu di navigazione">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
             <line x1="4" y1="7" x2="20" y2="7"></line>
@@ -208,8 +208,8 @@
         </nav>
         <div class="mobile-nav-ctas">
           <a class="btn btn-discord" href="https://discord.gg/KpAYHHsrzV" target="_blank" rel="noopener noreferrer">Community Discord</a>
-          <a class="btn btn-primary" href="https://github.com/dylantorresin/vesper-lotro-patcher/releases/download/v1.7.2/Vesper.LotRO.Patcher_1.7.2_x64-setup.exe">Scarica Patcher (.exe)</a>
-          <a class="btn btn-glass" href="https://apps.microsoft.com/detail/9PFPC326XMBF" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
+          <a class="btn btn-primary" href="https://apps.microsoft.com/detail/9PFPC326XMBF" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
+          <a class="btn btn-glass" href="https://github.com/dylantorresin/vesper-lotro-launcher/releases/latest" target="_blank" rel="noopener noreferrer">Release &amp; SHA-256</a>
         </div>
       </div>
     </div>
@@ -226,7 +226,7 @@
         </nav>
         <h1>Guida Installazione, Sicurezza &amp; FAQ</h1>
         <p class="page-hero-lead">
-          Tutto l'occorrente per installare <strong>Vesper LotRO Patcher v1.7.2</strong> (o <strong>Vesper Launcher</strong> su <a href="https://apps.microsoft.com/detail/9PFPC326XMBF" target="_blank" rel="noopener noreferrer">Microsoft Store</a>) su Windows 10 e Windows 11 (64-bit) sia con Steam sia con il launcher ufficiale Standing Stone Games, verificare gli hash SHA-256 e ripristinare l'inglese quando vuoi.
+          Tutto l'occorrente per installare <strong>Vesper Launcher v2.0.2</strong> dal <a href="https://apps.microsoft.com/detail/9PFPC326XMBF" target="_blank" rel="noopener noreferrer">Microsoft Store</a> su Windows 10 e Windows 11 (64-bit) sia con Steam sia con il launcher ufficiale Standing Stone Games, verificare gli hash SHA-256 dei pacchetti dati e ripristinare l'inglese quando vuoi.
         </p>
       </div>
     </section>
@@ -236,26 +236,26 @@
         <div class="section-head">
           <p class="eyebrow">Pronto in 2 Minuti</p>
           <h2 id="installazione-title">Installazione guidata in 4 passi</h2>
-          <p class="section-sub">Nessun file da copiare a mano: il Patcher individua la cartella del gioco tramite Registro Windows e librerie Steam su tutti i dischi.</p>
+          <p class="section-sub">Nessun installer <span class="mono">.exe</span> e nessun file da copiare a mano: Vesper Launcher individua la cartella del gioco tramite Registro Windows e librerie Steam su tutti i dischi.</p>
         </div>
 
         <ol class="timeline">
           <li class="timeline-step">
             <span class="step-medallion" aria-hidden="true">01</span>
-            <h3>Scarica Vesper</h3>
-            <p>Puoi installare <strong>Vesper Launcher</strong> dal <a href="https://apps.microsoft.com/detail/9PFPC326XMBF" target="_blank" rel="noopener noreferrer">Microsoft Store</a> (zero avvisi SmartScreen) oppure scaricare l'installer diretto <span class="mono file-token">Vesper.LotRO.Patcher_1.7.2_x64-setup.exe</span> (<span class="mono">SHA256SUMS-installers.txt</span>).</p>
+            <h3>Installa da Store</h3>
+            <p>Installa <strong>Vesper Launcher</strong> direttamente dal <a href="https://apps.microsoft.com/detail/9PFPC326XMBF" target="_blank" rel="noopener noreferrer">Microsoft Store</a> (app MSIX firmata, zero avvisi SmartScreen e aggiornamenti automatici gestiti da Windows).</p>
           </li>
 
           <li class="timeline-step">
             <span class="step-medallion" aria-hidden="true">02</span>
-            <h3>Avvia su Windows</h3>
-            <p>Se compare l'avviso blu Windows SmartScreen, clicca <strong>Ulteriori informazioni → Esegui comunque</strong>. Con il launcher ufficiale SSG (in <span class="mono">Program Files</span>), avvia Vesper come Amministratore.</p>
+            <h3>Avvia e scegli LOTRO</h3>
+            <p>Apri <strong>Vesper Launcher</strong> da Start e seleziona <strong>LOTRO</strong> (supporta anche <strong>SWTOR</strong>). Con il launcher ufficiale SSG in <span class="mono">Program Files</span>, usa <strong>tasto destro → Esegui come amministratore</strong>.</p>
           </li>
 
           <li class="timeline-step">
             <span class="step-medallion" aria-hidden="true">03</span>
             <h3>Chiudi LOTRO</h3>
-            <p>Chiudi completamente il gioco e il launcher ufficiale (il Patcher rileva da solo Steam e launcher SSG).</p>
+            <p>Chiudi completamente il gioco e il launcher ufficiale (<strong>Vesper Launcher</strong> rileva da solo Steam e launcher SSG).</p>
           </li>
 
           <li class="timeline-step">
@@ -267,16 +267,16 @@
 
         <div class="safety-duo">
           <div class="safety-box">
-            <h3>Avviso SmartScreen &amp; Verifica SHA-256</h3>
+            <h3>App firmata Microsoft Store &amp; Verifica SHA-256</h3>
             <p>
-              Preferisci zero avvisi? Installa <strong>Vesper Launcher</strong> dal <a href="https://apps.microsoft.com/detail/9PFPC326XMBF" target="_blank" rel="noopener noreferrer">Microsoft Store</a>. Sull'installer diretto <span class="mono">.exe</span> gli eseguibili privi di certificato commerciale attivano normalmente Windows SmartScreen; puoi controllarne l'integrità esatta rispetto a <span class="mono">SHA256SUMS-installers.txt</span> in PowerShell:
+              Da <strong>v2.0.2</strong> l'app è distribuita esclusivamente come pacchetto MSIX firmato su <a href="https://apps.microsoft.com/detail/9PFPC326XMBF" target="_blank" rel="noopener noreferrer">Microsoft Store</a> (zero installer <span class="mono">.exe</span> e zero avvisi SmartScreen). Ogni pacchetto testi e modulo scaricato da GitHub Releases è inoltre verificato automaticamente tramite <span class="mono">SHA256SUMS.txt</span>:
             </p>
-            <pre class="code-block">Get-FileHash .\Vesper.LotRO.Patcher_1.7.2_x64-setup.exe -Algorithm SHA256</pre>
+            <pre class="code-block">Get-FileHash .\texts_it_U50.4_r2.db.zst -Algorithm SHA256</pre>
           </div>
           <div class="safety-box safety-box-ok">
-            <h3>Ripristino inglese e aggiornamento rapido (<span class="mono">v1.7.2</span>)</h3>
+            <h3>Ripristino inglese e aggiornamento rapido (<span class="mono">v2.0.2</span>)</h3>
             <p>
-              Nella scheda <strong>Giocatore</strong> puoi cliccare <strong>Ripristina file inglesi originali</strong> in qualsiasi momento per ripristinare testi, schermate, mappe e video in pochi secondi. Quando invece SSG pubblica una patch ufficiale, <strong>Vesper v1.7.2</strong> rileva in meno di 1 secondo le sole sezioni toccate dall'aggiornamento e le riallinea rapidamente senza riscaricare o ricostruire tutto da zero.
+              Nella scheda <strong>Giocatore</strong> puoi cliccare <strong>Ripristina file inglesi originali</strong> in qualsiasi momento per ripristinare testi, schermate, mappe e video in pochi secondi. Quando invece SSG pubblica una patch ufficiale, <strong>Vesper Launcher v2.0.2</strong> rileva in meno di 1 secondo le sole sezioni toccate dall'aggiornamento e le riallinea rapidamente senza riscaricare o ricostruire tutto da zero.
             </p>
           </div>
         </div>
@@ -294,14 +294,14 @@
           <details class="faq-item" open>
             <summary>Funziona sia con il launcher ufficiale sia con Steam?</summary>
             <div class="faq-answer">
-              <p>Sì. Vesper LotRO Patcher rileva automaticamente la cartella di The Lord of the Rings Online (sia installazione standalone Standing Stone Games via Registro Windows sia Steam multi-disco tramite <span class="mono">libraryfolders.vdf</span>) e installa i file nella posizione corretta. Se hai un'installazione portatile insolita puoi selezionare la cartella manualmente con <strong>Cambia…</strong>.</p>
+              <p>Sì. Vesper Launcher rileva automaticamente la cartella di The Lord of the Rings Online (sia installazione standalone Standing Stone Games via Registro Windows sia Steam multi-disco tramite <span class="mono">libraryfolders.vdf</span>) e installa i file nella posizione corretta. Se hai un'installazione portatile insolita puoi selezionare la cartella manualmente con <strong>Cambia…</strong>.</p>
             </div>
           </details>
 
           <details class="faq-item">
             <summary>Cosa succede quando esce una nuova patch ufficiale di LOTRO?</summary>
             <div class="faq-answer">
-              <p>Tutti i testi invariati restano in italiano e solo le frasi aggiunte o modificate da Standing Stone Games restano temporaneamente in inglese finché non pubblichiamo l'aggiornamento. Dalla versione <strong>1.7.0</strong> Vesper rileva in meno di un secondo le sole sezioni toccate da SSG e le riallinea rapidamente: apri il Patcher e clicca <strong>Aggiorna Traduzione Italiana</strong>.</p>
+              <p>Tutti i testi invariati restano in italiano e solo le frasi aggiunte o modificate da Standing Stone Games restano temporaneamente in inglese finché non pubblichiamo l'aggiornamento. Dalla versione <strong>1.7.0</strong> Vesper rileva in meno di un secondo le sole sezioni toccate da SSG e le riallinea rapidamente: apri <strong>Vesper Launcher</strong> e clicca <strong>Aggiorna Traduzione Italiana</strong>.</p>
             </div>
           </details>
 
@@ -313,30 +313,30 @@
           </details>
 
           <details class="faq-item">
-            <summary>Windows mostra l'avviso blu SmartScreen durante l'installazione: è normale?</summary>
+            <summary>Serve ancora scaricare un file .exe o aggirare Windows SmartScreen?</summary>
             <div class="faq-answer">
-              <p>Sì, è normale per i nuovi eseguibili fan-made privi di certificato commerciale a pagamento. Clicca <strong>Ulteriori informazioni → Esegui comunque</strong>. Su ogni release trovi il file <span class="mono">SHA256SUMS-installers.txt</span> per verificare l'integrità dei pacchetti.</p>
+              <p>No: dalla versione <strong>2.0.2</strong> <strong>Vesper Launcher</strong> è distribuito esclusivamente su <a href="https://apps.microsoft.com/detail/9PFPC326XMBF" target="_blank" rel="noopener noreferrer">Microsoft Store</a> come app MSIX firmata, quindi non c'è alcun <span class="mono">.exe</span> da scaricare né avvisi SmartScreen. Se avevi installato una vecchia versione <span class="mono">v1.x (.exe)</span>, i backup locali vengono comunque riconosciuti automaticamente.</p>
             </div>
           </details>
 
           <details class="faq-item">
             <summary>Compare «Accesso negato (os error 5)» con il launcher ufficiale: come risolvo?</summary>
             <div class="faq-answer">
-              <p>Chiudi Vesper e riaprilo con <strong>tasto destro → Esegui come amministratore</strong> (vale anche per <strong>Vesper Launcher</strong> dal menu Start). Se persiste, controlla che <span class="mono">client_local_English.dat</span> non sia in <em>Sola lettura</em> e che l'antivirus non blocchi la cartella di LOTRO.</p>
+              <p>Chiudi Vesper Launcher e riaprilo dal menu Start con <strong>tasto destro → Esegui come amministratore</strong>. Se persiste, controlla che <span class="mono">client_local_English.dat</span> non sia in <em>Sola lettura</em> e che l'antivirus non blocchi la cartella di LOTRO.</p>
             </div>
           </details>
 
           <details class="faq-item">
             <summary>Cosa introduce la revisione U50.2 r10 rispetto alla r9?</summary>
             <div class="faq-answer">
-              <p>La revisione <strong>U50.2 r10</strong> richiede <strong>Vesper Patcher v1.7.0</strong> e introduce l'accordo grammaticale dinamico italiano su genere del personaggio (titoli, imprese, reputazione, stati di combattimento e 112 gradi di artigianato Maschile/Femminile) e articoli su oggetti, notifiche di zaino/negozio e tooltip difensivi (Blocco, Parata, Schivata), insieme a 236 rifiniture di genere/prosa e 10 miglioramenti d'interfaccia, oggi estesi fino alla revisione <strong>U50.4 r2</strong> (2.052 contesti dinamici) e al <strong>Glossario V3.4</strong> (856 voci).</p>
+              <p>La revisione <strong>U50.2 r10</strong> richiede <strong>Vesper v1.7.0+</strong> (oggi <strong>Vesper Launcher v2.0.2</strong>) e introduce l'accordo grammaticale dinamico italiano su genere del personaggio (titoli, imprese, reputazione, stati di combattimento e 112 gradi di artigianato Maschile/Femminile) e articoli su oggetti, notifiche di zaino/negozio e tooltip difensivi (Blocco, Parata, Schivata), insieme a 236 rifiniture di genere/prosa e 10 miglioramenti d'interfaccia, oggi estesi fino alla revisione <strong>U50.4 r2</strong> (2.052 contesti dinamici) e al <strong>Glossario V3.4</strong> (856 voci).</p>
             </div>
           </details>
 
           <details class="faq-item">
             <summary><span class="faq-q">I comandi chat <span class="mono">/</span> e gli emote restano in inglese?</span></summary>
             <div class="faq-answer">
-              <p>Sì. Tutti i comandi chat <span class="mono">/</span> (<span class="mono">/ui layout save</span>, <span class="mono">/plugins manager</span>, <span class="mono">/stuck</span>, <span class="mono">/who</span>, <span class="mono">/lff</span>…) e tutti i 276 comandi <span class="mono">/emote</span> (<span class="mono">/bow</span>, <span class="mono">/dance</span>, <span class="mono">/cheer</span>…) restano al 100% in inglese così macro, plugin Lua e guide online funzionano sempre. Consulta la pagina dedicata <a href="../comandi-chat/">Comandi Chat /</a>.</p>
+              <p>Sì. Tutti i comandi chat <span class="mono">/</span> (<span class="mono">/ui layout save</span>, <span class="mono">/plugins manager</span>, <span class="mono">/stuck</span>, <span class="mono">/who</span>, <span class="mono">/lff</span>…) e tutti i 276 comandi <span class="mono">/emote</span> (<span class="mono">/bow</span>, <span class="mono">/dance</span>, <span class="mono">/cheer</span>…) restano al 100% in inglese così macro, plugin Lua e guide online funzionano sempre. Consulta la pagina dedicata <a href="../comandi-chat/">Comandi Chat /</a> (la stessa guida è inclusa offline dentro <strong>Vesper Launcher</strong>).</p>
             </div>
           </details>
 
@@ -361,7 +361,7 @@
       <div class="container">
         <div class="community-banner">
           <div class="community-intro">
-            <img class="mascot-img-lg" src="../assets/vesper-mascot.png" alt="Mascotte Vesper LotRO Patcher" width="64" height="64" loading="lazy" />
+            <img class="mascot-img-lg" src="../assets/vesper-mascot.png" alt="Mascotte Vesper Launcher" width="64" height="64" loading="lazy" />
             <div>
               <h2>Serve una mano con l'installazione?</h2>
               <p>Unisciti al server Discord LOTRO Italia per assistenza rapida oppure apri una segnalazione su GitHub Issues.</p>
@@ -370,7 +370,7 @@
 
           <div class="community-ctas">
             <a class="btn btn-discord" href="https://discord.gg/KpAYHHsrzV" target="_blank" rel="noopener noreferrer">Discord LOTRO Italia</a>
-            <a class="btn btn-glass" href="https://github.com/dylantorresin/vesper-lotro-patcher/issues" target="_blank" rel="noopener noreferrer">Segnala un problema</a>
+            <a class="btn btn-glass" href="https://github.com/dylantorresin/vesper-lotro-launcher/issues" target="_blank" rel="noopener noreferrer">Segnala un problema</a>
             <a class="btn btn-paypal" href="https://paypal.me/DylanTorresin" target="_blank" rel="noopener noreferrer">Supporta su PayPal</a>
           </div>
         </div>
@@ -388,9 +388,9 @@
         <a href="../comandi-chat/">Comandi /</a>
         <a href="../la-storia/">La Storia</a>
         <a href="../trasparenza-e-privacy/">Trasparenza &amp; Privacy</a>
-        <a href="https://github.com/dylantorresin/vesper-lotro-patcher/releases" target="_blank" rel="noopener noreferrer">Releases</a>
-        <a href="https://github.com/dylantorresin/vesper-lotro-patcher/blob/main/CHANGELOG-TRADUZIONE.md" target="_blank" rel="noopener noreferrer">Changelog Traduzione</a>
-        <a href="https://github.com/dylantorresin/vesper-lotro-patcher/blob/main/CHANGELOG-PATCHER.md" target="_blank" rel="noopener noreferrer">Changelog Patcher</a>
+        <a href="https://github.com/dylantorresin/vesper-lotro-launcher/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+        <a href="https://github.com/dylantorresin/vesper-lotro-launcher/blob/main/CHANGELOG-TRADUZIONE.md" target="_blank" rel="noopener noreferrer">Changelog Traduzione</a>
+        <a href="https://github.com/dylantorresin/vesper-lotro-launcher/blob/main/CHANGELOG-PATCHER.md" target="_blank" rel="noopener noreferrer">Changelog Launcher</a>
       </div>
     </div>
   </footer>

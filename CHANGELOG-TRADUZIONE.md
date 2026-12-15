@@ -2,7 +2,7 @@
 
 Tutte le novità e le revisioni dei testi in gioco, dalla più recente alla prima, più lo stato delle segnalazioni raccolte per i prossimi aggiornamenti.
 
-> Per installare o aggiornare la traduzione basta aprire **Vesper LotRO Patcher** e cliccare **Aggiorna Traduzione Italiana**.  
+> Per installare o aggiornare la traduzione basta aprire **Vesper Launcher** ([Microsoft Store](https://apps.microsoft.com/detail/9PFPC326XMBF)) e cliccare **Aggiorna Traduzione Italiana**.  
 > Per le novità dell'applicazione Windows vedi **[Changelog Patcher (`CHANGELOG-PATCHER.md`)](CHANGELOG-PATCHER.md)**.
 
 ---
@@ -93,8 +93,8 @@ Tutte le novità e le revisioni dei testi in gioco, dalla più recente alla prim
 
 ---
 
-## In lavorazione per il prossimo aggiornamento (`U50.2 r11`)
+## In lavorazione per il prossimo aggiornamento (`U50.4 r3`)
 
 Raccolta continua delle segnalazioni in-game per il prossimo aggiornamento cumulativo dei testi.
 
-Hai notato un errore di traduzione, un testo tagliato o un nome strano in gioco? Segnalacelo sul **[Canale Discord LOTRO Italia](https://discord.gg/KpAYHHsrzV)** o nella sezione **[Issues](https://github.com/dylantorresin/vesper-lotro-patcher/issues)**: lo aggiungeremo alla coda del prossimo aggiornamento!
+Hai notato un errore di traduzione, un testo tagliato o un nome strano in gioco? Segnalacelo sul **[Canale Discord LOTRO Italia](https://discord.gg/KpAYHHsrzV)** o nella sezione **[Issues](https://github.com/dylantorresin/vesper-lotro-launcher/issues)**: lo aggiungeremo alla coda del prossimo aggiornamento!

@@ -451,36 +451,21 @@
       }
     }
 
-    // 7. Silent live sync with GitHub Latest release
+    // 7. Silent live sync with GitHub Latest release (version badge only; Store link stays canonical)
     if (typeof window.fetch === "function") {
       window
-        .fetch("https://api.github.com/repos/dylantorresin/vesper-lotro-patcher/releases/latest", {
+        .fetch("https://api.github.com/repos/dylantorresin/vesper-lotro-launcher/releases/latest", {
           headers: { Accept: "application/vnd.github+json" }
         })
         .then(function (res) {
           return res.ok ? res.json() : null;
         })
         .then(function (rel) {
-          if (!rel || !Array.isArray(rel.assets)) return;
-          var exe = rel.assets.find(function (a) {
-            return (
-              a &&
-              typeof a.name === "string" &&
-              a.name.toLowerCase().endsWith(".exe") &&
-              a.browser_download_url
-            );
-          });
-          if (exe) {
-            var dlIds = ["primary-download-btn", "header-download-btn", "mockup-download-btn"];
-            for (var d = 0; d < dlIds.length; d += 1) {
-              var el = document.getElementById(dlIds[d]);
-              if (el) el.href = exe.browser_download_url;
-            }
-          }
+          if (!rel) return;
           var tag = typeof rel.tag_name === "string" ? rel.tag_name.trim() : "";
           var badge = document.getElementById("live-version-badge");
           if (tag && badge && /^v\d+\.\d+\.\d+$/.test(tag)) {
-            badge.textContent = "Patcher " + tag + " · Testi U50.4 r2 · Windows x64";
+            badge.textContent = "Vesper Launcher " + tag + " · Testi U50.4 r2 · Microsoft Store";
           }
         })
         .catch(function () {});
