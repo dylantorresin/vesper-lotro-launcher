@@ -9,7 +9,12 @@ Storico pubblico delle versioni dell'applicazione desktop **Vesper Launcher** su
 
 ## Versioni rilasciate
 
-### `v2.0.2` *(15 dicembre 2026 — versione attuale su Microsoft Store; distribuzione esclusiva MSIX)*
+### `v2.0.3` *(15 dicembre 2026 — versione attuale su Microsoft Store; distribuzione esclusiva MSIX)*
+- **Modulo opzionale *Video intro di classe* (`8/8`) per *Star Wars: The Old Republic* (`8.0+`)**: introdotto nella scheda **`SWTOR · Giocatore`** il supporto completo per installare o rimuovere in qualsiasi momento i filmati introduttivi delle 8 classi in italiano (`Movies/en-us/`), con backup automatico degli originali inglesi, verifica SHA-256 integrale e ripristino bit-a-bit in 1 clic insieme ai file inglesi del gioco.
+- **Pronto per SWTOR Update `8.0`**: aggiornamento trasparente dei testi e gestione idempotente dei moduli già scaricati senza ri-scaricare i filmati ad ogni revisione testi.
+- **Distribuzione esclusiva Microsoft Store MSIX**: confermato il canale unico ufficiale tramite Microsoft Store ([Microsoft Store](https://apps.microsoft.com/detail/9PFPC326XMBF)) senza installer `.exe` separati né avvisi Windows SmartScreen.
+
+### `v2.0.2` *(15 dicembre 2026 — distribuzione esclusiva MSIX)*
 - **Distribuzione esclusiva tramite Microsoft Store (`Vesper Launcher`)**: da `v2.0.2` l'applicazione desktop viene distribuita **unicamente** come pacchetto ufficiale Microsoft Store MSIX ([Microsoft Store](https://apps.microsoft.com/detail/9PFPC326XMBF)) — niente più installer `.exe` da scaricare manualmente e zero avvisi Windows SmartScreen. Chi utilizza una vecchia installazione `.exe` (`v1.x`) può passare in qualsiasi momento a **Vesper Launcher** su Store mantenendo intatti backup e impostazioni locali.
 - **Compatibilità piena *Star Wars: The Old Republic* (archivio append-only + backup originale)**: riscritto il motore di patching `.tor` in modalità append-only (l'archivio BioWare originale resta intatto bit-a-bit evitando qualsiasi codice `loc:` in gioco) con salvataggio automatico del backup binario originale per un ripristino inglese **esatto al 100%** in un clic. Chi aveva installato con `v2.0.0`/`v2.0.1` viene guidato automaticamente a una verifica una-tantum dei file su Steam/launcher EA prima di applicare la traduzione pulita.
 - **Interfaccia multi-gioco più pulita e coerente**: barra superiore semplificata nella schermata **Giochi**, badge colorato **`LOTRO` / `SWTOR`** sempre visibile nell'area giocatore e su **Vesper Translate Hub**, collegamenti *Discord Community* e *lotroitalia.it* dedicati all'area **LOTRO**, scheda **SWTOR** allineata a quella di **LOTRO** e selettore *Dimensione testo* spostato ordinatamente nelle **Impostazioni (`⚙`)**.
