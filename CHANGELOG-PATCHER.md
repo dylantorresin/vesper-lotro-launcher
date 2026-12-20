@@ -9,7 +9,12 @@ Storico pubblico delle versioni dell'applicazione desktop **Vesper Launcher** su
 
 ## Versioni rilasciate
 
-### `v2.0.3` *(15 dicembre 2026 — versione attuale su Microsoft Store; distribuzione esclusiva MSIX)*
+### `v2.0.4` *(20 dicembre 2026 — aggiornamento su Microsoft Store; distribuzione esclusiva MSIX)*
+- **Vesper Translate Hub — ricerca `Solo IT`, import JSON e file grandi**: nuovo menu **`EN + IT` / `Solo IT` / `Solo EN`** nella ricerca e nell'esportazione JSON (portata fino a `25.000` righe), nuovo pulsante **`Importa JSON`** per revisori con anteprima e conferma delle bozze, e caricamento centrato del contesto anche sui file più grandi (`.stb` oltre `2.000` righe).
+- **Glossario e stabilità sessioni migliorati**: pieno supporto alla freccia `->` nelle note contestuali LOTRO, consultazione in sola lettura dei termini vietati SWTOR con avviso Title Case, preservazione delle credenziali salvate (**Ricordami**) alla scadenza automatica della sessione, validazione live della variante femminile (`text_it_f`) e protezione da errori HTML temporanei o test bozze a `0` righe.
+- **Editor SWTOR e barra Hub più puliti**: nuovi indicatori per gli a-capo invisibili (`↵`) con contatore live IT/EN, codici di errore/avviso del validatore tradotti in italiano chiaro, fasce lunghezza dedicate a SWTOR (`Cortissimo`–`Lungo`) e barra traduttori snellita con i nuovi menu a tendina **`Altro ▾`** e **`JSON ▾`**.
+
+### `v2.0.3` *(15 dicembre 2026 — distribuzione esclusiva MSIX)*
 - **Modulo opzionale *Video intro di classe* (`8/8`) per *Star Wars: The Old Republic* (`8.0+`)**: introdotto nella scheda **`SWTOR · Giocatore`** il supporto completo per installare o rimuovere in qualsiasi momento i filmati introduttivi delle 8 classi in italiano (`Movies/en-us/`), con backup automatico degli originali inglesi, verifica SHA-256 integrale e ripristino bit-a-bit in 1 clic insieme ai file inglesi del gioco.
 - **Pronto per SWTOR Update `8.0`**: aggiornamento trasparente dei testi e gestione idempotente dei moduli già scaricati senza ri-scaricare i filmati ad ogni revisione testi.
 - **Distribuzione esclusiva Microsoft Store MSIX**: confermato il canale unico ufficiale tramite Microsoft Store ([Microsoft Store](https://apps.microsoft.com/detail/9PFPC326XMBF)) senza installer `.exe` separati né avvisi Windows SmartScreen.
