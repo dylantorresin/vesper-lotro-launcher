@@ -465,7 +465,7 @@
           var tag = typeof rel.tag_name === "string" ? rel.tag_name.trim() : "";
           var badge = document.getElementById("live-version-badge");
           if (tag && badge && /^v\d+\.\d+\.\d+$/.test(tag)) {
-            badge.textContent = "Vesper Launcher " + tag + " · Testi U50.4 r3 · Microsoft Store";
+            badge.textContent = "Vesper Launcher " + tag + " · Testi U50.4 r4 · Microsoft Store";
           }
         })
         .catch(function () {});

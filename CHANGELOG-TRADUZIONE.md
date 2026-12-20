@@ -9,7 +9,12 @@ Tutte le novità e le revisioni dei testi in gioco, dalla più recente alla prim
 
 ## Revisioni rilasciate
 
-### `U50.4 — Revisione r3` *(20 dicembre 2026 — versione attuale, richiede Patcher v1.7.0+)*
+### `U50.4 — Revisione r4` *(20 dicembre 2026 — versione attuale, richiede Patcher v1.7.0+)*
+- **Rifiniture mirate da revisione completa di tutto il database (`288` correzioni su `718.141` / `824.166` righe totali)**:
+  - **Tooltip di combattimento (`211` correzioni)**: riparati `10` valori percentuali errati su *Blocco, Parata e Schivata Parziali* (`9%` al posto di `27.5%`) e uniformata la forma *e Schivata* al posto di *ed Schivata* (`201` tooltip, zero residui).
+  - **Chiarezza luoghi, tag e canone (`77` correzioni)**: sistemate `70` preposizioni articolate davanti a luoghi e locande (*alla Ripida*, *al Puledro Impennato*, *alla Locanda Abbandonata*, *allo Scudo Scheggiato*, *ai/sui Cavalletti*, *dalle Caverne del Tesoro*, *alle Guglie del Margine*), riagganciati `4` tag grammaticali staccati e chiuse le ultime `13` rifiniture sul canone Alliata/Principe (*Acquitrini dei Cigni*, *Dunclivo*, *Sarnoguado*, *Fiume Grigio*, *Gastaldo Fastred*, *Valli di Pietra*, *Brea*, *Falda*, *mezzuomo*, *Paffuti*, *Issasabbia*, *Mungo Tana*).
+
+### `U50.4 — Revisione r3` *(20 dicembre 2026 — richiede Patcher v1.7.0+)*
 - **Bonifica qualità sul canone storico Alliata/Principe (`472` testi aggiornati su `718.141` / `824.166` righe totali)**:
   - **Toponimi e popoli uniformati**: *Tondovallo* (`Derndingle`), *Piandifune* (`Tighfield`), *Falda* (`Folde`), *Carroccia* (`Carrock`, con articoli e preposizioni femminili corretti), *Sturo / Sturi / Stura* (`Stoor` / `Stoors`), *Brea* (`Bree`), *Nuovoborgo* (`Newbury`), *Boldigenio* (`Budgeford`), *Rivalunga* (`Langstrand`), *Lungo Squarcio* (`Long Cleeve`) e *Avenale* (`Oatbarton`).
   - **Cognomi della Contea riallineati**: *Bolgeri*, *Scavari*, *Buonabbastanza*, *Tanabuca*, *Codadivolpe*, *Piedimelma*, *Piedebianco*, *Sottocolle*, *Tassi*, *Mungo Tana*, *Nododiradice*, *Manoverde*, *Artemisia*, *Sabbioso* e *Duepiedi*.
