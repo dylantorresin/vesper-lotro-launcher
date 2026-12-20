@@ -9,7 +9,13 @@ Tutte le novità e le revisioni dei testi in gioco, dalla più recente alla prim
 
 ## Revisioni rilasciate
 
-### `U50.4 — Revisione r2` *(13 dicembre 2026 — versione attuale, richiede Patcher v1.7.0+)*
+### `U50.4 — Revisione r3` *(20 dicembre 2026 — versione attuale, richiede Patcher v1.7.0+)*
+- **Bonifica qualità sul canone storico Alliata/Principe (`472` testi aggiornati su `718.141` / `824.166` righe totali)**:
+  - **Toponimi e popoli uniformati**: *Tondovallo* (`Derndingle`), *Piandifune* (`Tighfield`), *Falda* (`Folde`), *Carroccia* (`Carrock`, con articoli e preposizioni femminili corretti), *Sturo / Sturi / Stura* (`Stoor` / `Stoors`), *Brea* (`Bree`), *Nuovoborgo* (`Newbury`), *Boldigenio* (`Budgeford`), *Rivalunga* (`Langstrand`), *Lungo Squarcio* (`Long Cleeve`) e *Avenale* (`Oatbarton`).
+  - **Cognomi della Contea riallineati**: *Bolgeri*, *Scavari*, *Buonabbastanza*, *Tanabuca*, *Codadivolpe*, *Piedimelma*, *Piedebianco*, *Sottocolle*, *Tassi*, *Mungo Tana*, *Nododiradice*, *Manoverde*, *Artemisia*, *Sabbioso* e *Duepiedi*.
+  - **`10` correzioni puntuali**: rimossa una virgoletta di troppo su *Ost Celebrant*, sistemato il registro del *voi* e il cognome per il *Sindaco Buonabbastanza*, corretto *Masticatore d'Ossa sconfitto!*, sistemata la frase della *nube ardente della Tempesta* e corrette le iniziali maiuscole su *Nell'Ironfold* e *Tipo di danno di Echi di Battaglia*.
+
+### `U50.4 — Revisione r2` *(13 dicembre 2026 — richiede Patcher v1.7.0+)*
 - **Integrazione massiccia Freemont (`46.949` contributi integrati e validati su `718.141` / `824.166` righe totali)**:
   - **`19.054` conferme esatte** e **`27.110` revisioni promosse** nelle regioni più recenti e storiche (tra cui **Gundabad**, **L'eredità di Durin Libri 1–11**, **Oltrecontea**, **l'Angolo** e **Bosco Selvaggio**), riparate anche `10` etichette d'interfaccia brevi per la massima chiarezza nei menu di gioco (*Ripara Tutto*, *Vendi Tutto*, *Crea Tutto*, *Mostra Tracciatore*, ecc.).
   - **`785` nuovi accordi dinamici Maschile/Femminile e tag di genere sugli oggetti** (`2.052` contesti dinamici totali) per accordare correttamente titoli, notifiche e oggetti in base al personaggio.
