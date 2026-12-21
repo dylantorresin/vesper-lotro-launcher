@@ -14,7 +14,7 @@ La traduzione copre **missioni, dialoghi, interfaccia, abilità e oggetti**, olt
 
 **Vesper Launcher** è l'app gratuita di **LotRO Italia** che installa, aggiorna e ripristina la traduzione sul tuo PC senza dover toccare file a mano e senza avvisi SmartScreen. Questo repository ospita esclusivamente i pacchetti dati ufficiali della traduzione e le note di rilascio:
 
-1. **Installa Vesper Launcher da Microsoft Store (`v2.0.3`)**: scaricalo direttamente dalla scheda ufficiale **[Microsoft Store](https://apps.microsoft.com/detail/9PFPC326XMBF)** *(dalla `v2.0.2` è distribuito esclusivamente su Microsoft Store come app MSIX firmata; gli installer `.exe` precedenti sono stati dismessi)*.
+1. **Installa Vesper Launcher da Microsoft Store (`v2.0.6`)**: scaricalo direttamente dalla scheda ufficiale **[Microsoft Store](https://apps.microsoft.com/detail/9PFPC326XMBF)** *(dalla `v2.0.2` è distribuito esclusivamente su Microsoft Store come app MSIX firmata; gli installer `.exe` precedenti sono stati dismessi)*.
 2. **Chiudi completamente LOTRO e il launcher ufficiale**.
 3. Apri **Vesper Launcher** e seleziona **LOTRO** *(se il launcher ufficiale SSG è in `Program Files`, avvialo da Start con **tasto destro → Esegui come amministratore**)*. Rileva LOTRO in automatico (usa **Cambia...** solo per cartelle personalizzate), scegli i moduli che desideri (**Testi di gioco**, **Schermate di caricamento**, **Mappe in italiano** e l'opzionale **Video in italiano**) e clicca **Installa Traduzione Italiana**. Quando ha finito, avvia LOTRO!
 
