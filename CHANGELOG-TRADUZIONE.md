@@ -9,7 +9,14 @@ Tutte le novità e le revisioni dei testi in gioco, dalla più recente alla prim
 
 ## Revisioni rilasciate
 
-### `U50.4 — Revisione r4` *(20 dicembre 2026 — versione attuale, richiede Patcher v1.7.0+)*
+### `U50.4 — Revisione r5` *(21 dicembre 2026 — versione attuale, richiede Patcher v1.7.0+)*
+- **Integrazione selettiva Freemont `2026.12.19`, `+5.343` accordi M/F e bonifica Alliata/Principe `V3.5` (`718.139` / `824.166` righe totali)**:
+  - **`+5.343` nuovi accordi dinamici di genere Maschile/Femminile in gioco** (totale **`7.395`** contesti L2/L3 dinamici su titoli, imprese, reputazione, stati e dialoghi).
+  - **`+4.786` stringhe promosse a revisionate** grazie al confronto incrociato con il nuovo pacchetto Freemont `2026.12.19`.
+  - **Allineamento massivo al Glossario `V3.5` (`871` voci, canone Alliata/Principe verificato su `jrrtolkien.it`)**: **`975`** termini aggiuntivi uniformati (*Scavari*, *Tassi*, *Issasabbia*, *Cancello Cornorosso*, *Piandifune*, *Palazzo d'Oro*, *Flagello di Durin*, *Carrieri*, *Foresta Druadana*, *Piedimelma*, *Agrifogliere*, *Roccia di Erech*, *Fenmark*, *Salimpozzo*, *Cupola di Stelle*, *Pontelagolungo*, *Valico di Tarlang*, *Forti della Strada Maestra*, *Sturoi*, *Lotta delle Stirpi*, *Ponte sul Brandivino*, *Rivalunga*), **`530`** allineamenti diretti AIST (*Tempi Remoti*, *Porta Nera*, *Via del Sud*, *Enrico Lanicardo*, *Troll delle Pietre*, *Lingua Corrente*, *Gente Piccola*, *Cancello Est*, *Gemma Elfica*, *Scatha il Drago*, *Ministro delle Poste*, *Gaffiere*, *Caprifogli*, *Raffa*, *Monti di Terrore*, *Monte Invasato*), disambiguazione *Woodsman* (`Taglialegna`, `72`) vs *Woodmen* (`Boscaioli`, `251`) e zero residui *Mandimartello*.
+  - **Qualità e interfaccia**: **`717`** dialoghi riallineati al registro naturale `tu` (invece di `voi`), **`18`** etichette UI ripulite senza abbreviazioni ambigue (*Blocchi Incursione*, *Chi è in linea*, ecc.) e `2` marker tecnici/comandi ripristinati in inglese (`Undef: FIXME!`, `tell`).
+
+### `U50.4 — Revisione r4` *(20 dicembre 2026 — richiede Patcher v1.7.0+)*
 - **Rifiniture mirate da revisione completa di tutto il database (`288` correzioni su `718.141` / `824.166` righe totali)**:
   - **Tooltip di combattimento (`211` correzioni)**: riparati `10` valori percentuali errati su *Blocco, Parata e Schivata Parziali* (`9%` al posto di `27.5%`) e uniformata la forma *e Schivata* al posto di *ed Schivata* (`201` tooltip, zero residui).
   - **Chiarezza luoghi, tag e canone (`77` correzioni)**: sistemate `70` preposizioni articolate davanti a luoghi e locande (*alla Ripida*, *al Puledro Impennato*, *alla Locanda Abbandonata*, *allo Scudo Scheggiato*, *ai/sui Cavalletti*, *dalle Caverne del Tesoro*, *alle Guglie del Margine*), riagganciati `4` tag grammaticali staccati e chiuse le ultime `13` rifiniture sul canone Alliata/Principe (*Acquitrini dei Cigni*, *Dunclivo*, *Sarnoguado*, *Fiume Grigio*, *Gastaldo Fastred*, *Valli di Pietra*, *Brea*, *Falda*, *mezzuomo*, *Paffuti*, *Issasabbia*, *Mungo Tana*).
@@ -104,7 +111,7 @@ Tutte le novità e le revisioni dei testi in gioco, dalla più recente alla prim
 
 ---
 
-## In lavorazione per il prossimo aggiornamento (`U50.4 r3`)
+## In lavorazione per il prossimo aggiornamento (`U50.4 r6`)
 
 Raccolta continua delle segnalazioni in-game per il prossimo aggiornamento cumulativo dei testi.
 
