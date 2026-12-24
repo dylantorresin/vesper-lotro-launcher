@@ -9,7 +9,13 @@ Tutte le novità e le revisioni dei testi in gioco, dalla più recente alla prim
 
 ## Revisioni rilasciate
 
-### `U50.4 — Revisione r5` *(21 dicembre 2026 — versione attuale, richiede Patcher v1.7.0+)*
+### `U50.4 — Revisione r6` *(24 dicembre 2026 — versione attuale, richiede Patcher v1.7.0+)*
+- **Grande revisione qualitativa su tutto il gioco & Glossario `V3.6` (`718.184` / `824.166` righe, `0` testi attivi non revisionati)**:
+  - **Oltre `84.000` testi completati e revisionati (`84.241`)**: chiusa la revisione integrale sull'intera traduzione attiva di `U50.4` (`521.062` chiavi uniche revisionate) per offrire un italiano ancora più naturale, scorrevole e coerente dall'inizio alla fine.
+  - **`5.039` testi e `31` contesti rifiniti in 5 passate di controllo**: sistemati articoli, elisioni, concordanze di genere (*Intarsio*, *zizani*, *Fabbricante d'Armi Esperta*, *Difenditrice*, *Maestra Fabbra*), registro naturale `tu`/`voi` (eliminando ogni `Lei` fuori luogo) e rimossi gli ultimi residui francesi (*Rattleleaf* → *Fogliasonaglio*, *Scalarocce*, *Pietra Runica Spietata*, *Martello del Capitano*).
+  - **Uniformità globale di oggetti, creature, personaggi e luoghi (canone Alliata/Principe)**: riallineati in tutto il gioco nomi e termini ricorrenti (*Pungolo*, *Quartiermastro*, *Sorvegliante*, *Collocorvo*, *Bestia Alata*, *Mastro Fabbro*, *Carrieri*, *Poderi Meridionali*, *Custode del Forziere*, *Boscomaligno*, *Bosco Sommerso*, *Macabro Ardente*, *Boscoverde il Grande*, *Mezzo-Orco*, *Strisciante*, *Insidiatore*, *Corazza*, *Gingillo*, *Guanti d'Arme da Battaglia*, *Braci*, *Stirpe della Terra*, *Gente di Durin*, *Scrigno di Selezione*), con zero errori di validazione e comandi chat `/` protetti al 100% in inglese.
+
+### `U50.4 — Revisione r5` *(21 dicembre 2026 — richiede Patcher v1.7.0+)*
 - **Integrazione selettiva Freemont `2026.12.19`, `+5.343` accordi M/F e bonifica Alliata/Principe `V3.5` (`718.139` / `824.166` righe totali)**:
   - **`+5.343` nuovi accordi dinamici di genere Maschile/Femminile in gioco** (totale **`7.395`** contesti L2/L3 dinamici su titoli, imprese, reputazione, stati e dialoghi).
   - **`+4.786` stringhe promosse a revisionate** grazie al confronto incrociato con il nuovo pacchetto Freemont `2026.12.19`.
