@@ -9,6 +9,10 @@ Tutte le novità e le revisioni dei testi in gioco, dalla più recente alla prim
 
 ## Revisioni rilasciate
 
+### `Mappe Regionali v3 (221/221 — 100%)` & Glossario `V3.7` *(26 dicembre 2026)*
+- **Tutte le `221/221` mappe regionali della Terra di Mezzo in italiano (`100%`)**: completata l'intera collezione da Eriador fino a Rhovanion, Rohan, Gondor, Haradwaith e Mordor nel canone Alliata/Principe, con revisione grafica di precisione sulle zone classiche. Per scaricarle basta aprire **Vesper Launcher**, selezionare **Mappe in italiano** e cliccare **Aggiorna Traduzione Italiana** (`~77,5 MB`).
+- **Glossario `V3.7` (`1.376` voci canoniche Alliata/Principe)**: ampliato e corretto con oltre `500` nuovi toponimi, titoli e nomi invariati verificati su `jrrtolkien.it` (*Pienagrigia*, *Clivolungo*, *Collecorvo*, *Cascate di Rauros*, *Entobosco*, *Caverne Sfavillanti*, *Valle Morgul*, *Pipino*, *Tassitani*, *Luoghi Lontani*, *Agrifogliere*, *Porto delle Vele*, *La Flotta*, *Mordor Assediata*). Le correzioni sui testi di gioco corrispondenti sono già in coda per la prossima revisione della traduzione.
+
 ### `U50.4 — Revisione r6` *(24 dicembre 2026 — versione attuale, richiede Patcher v1.7.0+)*
 - **Grande revisione qualitativa su tutto il gioco & Glossario `V3.6` (`718.184` / `824.166` righe, `0` testi attivi non revisionati)**:
   - **Oltre `84.000` testi completati e revisionati (`84.241`)**: chiusa la revisione integrale sull'intera traduzione attiva di `U50.4` (`521.062` chiavi uniche revisionate) per offrire un italiano ancora più naturale, scorrevole e coerente dall'inizio alla fine.

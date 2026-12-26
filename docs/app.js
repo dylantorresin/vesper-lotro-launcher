@@ -206,7 +206,7 @@
       })(copyBtns[c]);
     }
 
-    // 6. Interactive Glossario V3.6 search, category filter & progressive scroll reveal
+    // 6. Interactive Glossario V3.7 search, category filter & progressive scroll reveal
     var glossaryGrid = document.getElementById("glossary-grid");
     var glossaryFilters = document.getElementById("glossary-filters");
     var glossarySearch = document.getElementById("glossary-search");
