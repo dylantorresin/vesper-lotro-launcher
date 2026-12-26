@@ -128,7 +128,7 @@ Tutte le novità e le revisioni dei testi in gioco, dalla più recente alla prim
 
 ---
 
-## In lavorazione per il prossimo aggiornamento (`U50.4 r6`)
+## In lavorazione per il prossimo aggiornamento (`U50.4 r8` / prossima patch SSG)
 
 Raccolta continua delle segnalazioni in-game per il prossimo aggiornamento cumulativo dei testi.
 
