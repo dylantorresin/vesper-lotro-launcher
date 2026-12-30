@@ -711,26 +711,18 @@ h1 {
 .stats-strip {
   background: var(--bg-deep);
   border-bottom: 1px solid var(--border);
-  padding-block: 1.85rem;
+  padding-block: 1.5rem;
 }
 
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.25rem;
 }
 
 .stat-item {
-  padding-inline: 1.25rem;
-  border-right: 1px solid rgba(229, 193, 88, 0.22);
-}
-
-.stat-item:first-child {
-  padding-left: 0;
-}
-
-.stat-item:last-child {
-  padding-right: 0;
-  border-right: none;
+  text-align: center;
+  padding: 0.4rem 0.5rem;
 }
 
 .stat-num {
@@ -750,7 +742,7 @@ h1 {
 }
 
 .stat-label {
-  margin-top: 0.3rem;
+  margin-top: 0.35rem;
   font-size: 0.85rem;
   color: var(--ink-muted);
 }
@@ -2511,18 +2503,6 @@ h3 {
     gap: 1.25rem;
   }
 
-  .stat-item {
-    border-right: none;
-    padding-inline: 0;
-    border-bottom: 1px solid rgba(229, 193, 88, 0.16);
-    padding-bottom: 0.85rem;
-  }
-
-  .stat-item:nth-last-child(-n+2) {
-    border-bottom: none;
-    padding-bottom: 0;
-  }
-
   .cmd-list,
   .portal-grid,
   .glossary-grid,
@@ -2618,20 +2598,6 @@ h3 {
   .safety-duo,
   .timeline {
     grid-template-columns: 1fr;
-  }
-
-  .stats-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .stat-item:nth-last-child(-n+2) {
-    border-bottom: 1px solid rgba(229, 193, 88, 0.16);
-    padding-bottom: 0.85rem;
-  }
-
-  .stat-item:last-child {
-    border-bottom: none;
-    padding-bottom: 0;
   }
 
   .title-row {
