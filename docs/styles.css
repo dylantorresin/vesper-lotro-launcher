@@ -739,6 +739,14 @@ h1 {
   font-weight: 700;
   color: var(--gold);
   line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+  transition: color 0.35s ease, text-shadow 0.35s ease;
+}
+
+.stat-num.is-counting,
+.story-kpi-value.is-counting {
+  color: var(--gold-bright);
+  text-shadow: 0 0 18px rgba(229, 193, 88, 0.32);
 }
 
 .stat-label {
