@@ -153,7 +153,8 @@
               L'applicazione <strong>Vesper Launcher</strong> opera esclusivamente in locale sul computer dell'utente finale:
             </p>
             <ul>
-              <li>Non invia credenziali di gioco, dati del tuo account LOTRO o statistiche di sessione verso server esterni.</li>
+              <li>Non invia credenziali di gioco, dati del tuo account LOTRO, indirizzi IP salvati, identificatori di dispositivo o statistiche di sessione.</li>
+              <li><strong>Contatore anonimo dei pacchetti applicati (disattivabile):</strong> al termine dell'installazione di un pacchetto, Vesper Launcher può inviare una singola richiesta HTTPS (<span class="mono">vesper-stats.dyl-server.dev</span>, infrastruttura Cloudflare Workers + D1) contenente esclusivamente il nome del gioco e il tipo di modulo applicato (<span class="mono">texts</span>, <span class="mono">maps</span>, <span class="mono">loading_screens</span>, <span class="mono">videos</span>) per aggiornare i contatori pubblici aggregati. Il servizio non legge né salva indirizzi IP, cookie o ID macchina; la deduplica avviene solo in locale sul tuo PC e puoi disattivare il contatore in qualsiasi momento da <strong>Impostazioni → Configurazione avanzata</strong>.</li>
               <li>Prima di applicare la traduzione crea automaticamente un backup compresso del file <span class="mono">client_local_English.dat</span> originale e verifica ogni blocco con impronta <strong>SHA-256</strong>.</li>
               <li>In qualsiasi momento puoi tornare al client inglese originale in 1 clic tramite <strong>Ripristina file inglesi originali</strong> o la verifica file di Steam.</li>
             </ul>
@@ -169,7 +170,7 @@
             </p>
             <ul>
               <li><strong>Hosting statico (GitHub Pages):</strong> le pagine sono servite da infrastruttura CDN statica (GitHub Inc. / Fastly), che può registrare log tecnici temporanei di rete (indirizzo IP, user-agent) esclusivamente per sicurezza e distribuzione del traffico.</li>
-              <li><strong>Caricamenti tecnici client-side:</strong> il browser carica i font editoriali da Google Fonts e interroga in sola lettura l'API pubblica di <em>GitHub Releases</em> per mantenere sempre aggiornato il badge dell'ultima versione disponibile di Vesper Launcher.</li>
+              <li><strong>Caricamenti tecnici client-side:</strong> il browser carica i font editoriali da Google Fonts e interroga in sola lettura l'API pubblica di <em>GitHub Releases</em> (per il badge versione) e il micro-servizio aggregato <span class="mono">vesper-stats.dyl-server.dev</span> (per i contatori anonimi dei pacchetti scaricati).</li>
               <li><strong>Nessun dato salvato in locale:</strong> al momento non vengono scritti cookie né identificatori persistenti nel tuo browser da <span class="mono">lotroitalia.it</span>.</li>
             </ul>
           </article>
@@ -180,12 +181,11 @@
               Quando scegli di seguire un collegamento esterno dal sito (Discord, GitHub Releases, GitHub Issues o PayPal), la navigazione passa alle piattaforme rispettive, ciascuna regolata dalla propria informativa sulla privacy.
             </p>
             <ul>
-              <li><strong>Segnalazioni bug o refusi:</strong> <a href="https://github.com/dylantorresin/vesper-lotro-launcher/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a></li>
-              <li><strong>Community &amp; Supporto diretto:</strong> <a href="https://discord.gg/KpAYHHsrzV" target="_blank" rel="noopener noreferrer">Server Discord LOTRO Italia</a></li>
+              <li><strong>Community, Supporto &amp; Segnalazioni:</strong> <a href="https://discord.gg/KpAYHHsrzV" target="_blank" rel="noopener noreferrer">Server Discord LOTRO Italia</a></li>
               <li><strong>Release &amp; Hash crittografici:</strong> <a href="https://github.com/dylantorresin/vesper-lotro-launcher/releases" target="_blank" rel="noopener noreferrer">Archivio Release GitHub</a></li>
             </ul>
             <p style="margin-top:0.75rem;">
-              Ultimo aggiornamento informativa: <strong>15 dicembre 2026</strong>.
+              Ultimo aggiornamento informativa: <strong>1° gennaio 2027</strong>.
             </p>
           </article>
         </div>
